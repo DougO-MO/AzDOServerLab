@@ -1,0 +1,73 @@
+# ------------------------------
+# Core Terraform ignores
+# ------------------------------
+
+# Local Terraform working dir
+**/.terraform/*
+
+# State files (contain infra + secrets)
+*.tfstate
+*.tfstate.*
+
+# Lock file info (from apply)
+.terraform.tfstate.lock.info
+
+# Crash logs
+crash.log
+crash.*.log
+
+# ------------------------------
+# Sensitive / env-specific
+# ------------------------------
+
+# Variable files (often include secrets)
+*.tfvars
+*.tfvars.json
+
+# Environment variables
+.env
+.env.*
+.envrc
+
+# ------------------------------
+# Overrides (local only)
+# ------------------------------
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ------------------------------
+# Plan outputs
+# ------------------------------
+
+*.tfplan
+
+# ------------------------------
+# CLI config
+# ------------------------------
+
+.terraformrc
+terraform.rc
+
+# ------------------------------
+# Optional (depends on team)
+# ------------------------------
+
+# Terraform lock file (decide as a team)
+# .terraform.lock.hcl
+
+# Backup / temp files
+*.backup
+*.bak
+*.tmp
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Terragrunt cache (if used)
+.terragrunt-cache/
